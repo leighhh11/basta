@@ -1,0 +1,407 @@
+﻿Build1=Default,b4a.example
+File1=1.png
+File10=banana.bal
+File11=Banana.png
+File12=Black_Rice.jpg
+File13=BlackRice.bal
+File14=Blue Corn.jpg
+File15=bluecorn.bal
+File16=camera.png
+File17=cassava.bal
+File18=Cassava.png
+File19=dashboard.bal
+File2=2.png
+File20=dbcamera.png
+File21=dbplants.bal
+File22=Dent Corn.jpg
+File23=dentcorn.bal
+File24=Dinorado.bal
+File25=Dinorado.jpg
+File26=ficon1.png
+File27=ficon2.png
+File28=ficon3.png
+File29=ficon4.png
+File3=3.png
+File30=file_paths.xml
+File31=Flint Corn.jpg
+File32=flintcorn.bal
+File33=forgotpasswordpage.bal
+File34=Glutinous corn.jpg
+File35=glutinouscorn.bal
+File36=gobtn.png
+File37=history.png
+File38=homepage.bal
+File39=IR64.bal
+File4=4.png
+File40=IR64.jpg
+File41=Jasmin.jpg
+File42=JasmineRice.bal
+File43=loginpage.bal
+File44=logs.bal
+File45=MainPage.bal
+File46=Malagkit.bal
+File47=Malagkit.jpg
+File48=Mung Bean.png
+File49=MungBean.png
+File5=add.png
+File50=peanut.bal
+File51=Peanut.png
+File52=plantdash.bal
+File53=plantdb.bal
+File54=plants.png
+File55=potato.bal
+File56=Potato.png
+File57=PPicture.bal
+File58=ppicture.jpg
+File59=Red_Rice.jpg
+File6=addedplant.bal
+File60=RedRice.bal
+File61=Rice.jpg
+File62=rice_general.bal
+File63=rubberplant.png
+File64=rumcommand.png
+File65=search.bal
+File66=search.png
+File67=signuppage.bal
+File68=Soil.webp
+File69=SOilMate_20250625_091534_0000.png
+File7=AddPlant.bal
+File70=soilmatenewlogo.png
+File71=SoilScan.bal
+File72=soiltestico.png
+File73=soybean.bal
+File74=Soybean.png
+File75=startbtn.png
+File76=StarterPage.bal
+File77=startupage.png
+File78=Striped Corn.jpg
+File79=stripedcorn.bal
+File8=back.png
+File80=Sugarcane.png
+File81=Sweet Corn.jpg
+File82=Sweet Potato.png
+File83=SweetCore.jpg
+File84=sweetcorn.bal
+File85=sweetpotato.bal
+File86=Tinawon_Rice.jpg
+File87=TinawonRice.bal
+File88=tomato.bal
+File89=Tomato.png
+File9=backwhite.png
+File90=wccarets.jpg
+File91=weather.bal
+File92=wheat.bal
+File93=Wheat.png
+File94=whitecorn.bal
+File95=WhiteCorn.jpg
+File96=Yellow Corn.jpg
+File97=yellowcorn.bal
+File98=yelowcrnCTip.jpg
+FileGroup1=Default Group
+FileGroup10=Default Group
+FileGroup11=Default Group
+FileGroup12=Default Group
+FileGroup13=Default Group
+FileGroup14=Default Group
+FileGroup15=Default Group
+FileGroup16=Default Group
+FileGroup17=Default Group
+FileGroup18=Default Group
+FileGroup19=Default Group
+FileGroup2=Default Group
+FileGroup20=Default Group
+FileGroup21=Default Group
+FileGroup22=Default Group
+FileGroup23=Default Group
+FileGroup24=Default Group
+FileGroup25=Default Group
+FileGroup26=Default Group
+FileGroup27=Default Group
+FileGroup28=Default Group
+FileGroup29=Default Group
+FileGroup3=Default Group
+FileGroup30=Default Group
+FileGroup31=Default Group
+FileGroup32=Default Group
+FileGroup33=Default Group
+FileGroup34=Default Group
+FileGroup35=Default Group
+FileGroup36=Default Group
+FileGroup37=Default Group
+FileGroup38=Default Group
+FileGroup39=Default Group
+FileGroup4=Default Group
+FileGroup40=Default Group
+FileGroup41=Default Group
+FileGroup42=Default Group
+FileGroup43=Default Group
+FileGroup44=Default Group
+FileGroup45=Default Group
+FileGroup46=Default Group
+FileGroup47=Default Group
+FileGroup48=Default Group
+FileGroup49=Default Group
+FileGroup5=Default Group
+FileGroup50=Default Group
+FileGroup51=Default Group
+FileGroup52=Default Group
+FileGroup53=Default Group
+FileGroup54=Default Group
+FileGroup55=Default Group
+FileGroup56=Default Group
+FileGroup57=Default Group
+FileGroup58=Default Group
+FileGroup59=Default Group
+FileGroup6=Default Group
+FileGroup60=Default Group
+FileGroup61=Default Group
+FileGroup62=Default Group
+FileGroup63=Default Group
+FileGroup64=Default Group
+FileGroup65=Default Group
+FileGroup66=Default Group
+FileGroup67=Default Group
+FileGroup68=Default Group
+FileGroup69=Default Group
+FileGroup7=Default Group
+FileGroup70=Default Group
+FileGroup71=Default Group
+FileGroup72=Default Group
+FileGroup73=Default Group
+FileGroup74=Default Group
+FileGroup75=Default Group
+FileGroup76=Default Group
+FileGroup77=Default Group
+FileGroup78=Default Group
+FileGroup79=Default Group
+FileGroup8=Default Group
+FileGroup80=Default Group
+FileGroup81=Default Group
+FileGroup82=Default Group
+FileGroup83=Default Group
+FileGroup84=Default Group
+FileGroup85=Default Group
+FileGroup86=Default Group
+FileGroup87=Default Group
+FileGroup88=Default Group
+FileGroup89=Default Group
+FileGroup9=Default Group
+FileGroup90=Default Group
+FileGroup91=Default Group
+FileGroup92=Default Group
+FileGroup93=Default Group
+FileGroup94=Default Group
+FileGroup95=Default Group
+FileGroup96=Default Group
+FileGroup97=Default Group
+FileGroup98=Default Group
+Group=Default Group
+Library1=b4xpages
+Library10=okhttp
+Library11=okhttputils2
+Library12=phone
+Library13=randomaccessfile
+Library14=runtimepermissions
+Library15=sql
+Library16=stringutils
+Library17=xui
+Library18=xui views
+Library2=bctoast
+Library3=core
+Library4=fileprovider
+Library5=gps
+Library6=javaobject
+Library7=json
+Library8=nb6
+Library9=network
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~~\n~' --- Android SDK and Screen Support ---~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="21" android:targetSdkVersion="33"/>~\n~<supports-screens~\n~    android:largeScreens="true"~\n~    android:normalScreens="true"~\n~    android:smallScreens="true"~\n~    android:anyDensity="true" />~\n~)~\n~~\n~' --- Application Attributes ---~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~CreateResourceFromFile(Macro, Themes.LightTheme)~\n~CreateResourceFromFile(Macro, Core.NetworkClearText)~\n~SetApplicationAttribute(android:usesCleartextTraffic, "true")~\n~SetApplicationAttribute(android:windowFullscreen, "true")~\n~~\n~' --- GPS Feature ---~\n~AddManifestText(<uses-feature android:name="android.hardware.location.gps"/>)~\n~~\n~' --- Permissions ---~\n~AddPermission(android.permission.CAMERA)~\n~AddPermission(android.permission.READ_EXTERNAL_STORAGE)~\n~AddPermission(android.permission.WRITE_EXTERNAL_STORAGE)~\n~AddPermission(android.permission.INTERNET)~\n~AddPermission(android.permission.RECEIVE_BOOT_COMPLETED)~\n~AddPermission(android.permission.VIBRATE)~\n~AddPermission(android.permission.WAKE_LOCK)~\n~AddPermission(android.permission.FOREGROUND_SERVICE)~\n~AddPermission(android.permission.READ_MEDIA_IMAGES)~\n~~\n~~\n~~\n~' --- FileProvider setup (for camera & saving images) ---~\n~AddApplicationText(~\n~<provider~\n~    android:name="androidx.core.content.FileProvider"~\n~    android:authorities="${applicationId}.provider"~\n~    android:exported="false"~\n~    android:grantUriPermissions="true">~\n~    <meta-data~\n~        android:name="android.support.FILE_PROVIDER_PATHS"~\n~        android:resource="@xml/provider_paths" />~\n~</provider>~\n~)~\n~~\n~~\n~~\n~~\n~AddManifestText(<uses-permission~\n~   android:name="android.permission.WRITE_EXTERNAL_STORAGE"~\n~   android:maxSdkVersion="18" />~\n~)~\n~~\n~' Provider for internal app files (safe path)~\n~CreateResource(xml, provider_paths,~\n~<paths xmlns:android="http://schemas.android.com/apk/res/android">~\n~    <files-path name="internal_files" path="Added Plants/"/>~\n~</paths>~\n~)~\n~~\n~~\n~~\n~~\n~~\n~' --- Needed for Android 10+ (File Access Compatibility) ---~\n~SetApplicationAttribute(android:requestLegacyExternalStorage, "true")~\n~~\n~' --- Allow Camera Query (Required on Android 11+) ---~\n~AddManifestText(~\n~<queries>~\n~    <intent>~\n~        <action android:name="android.media.action.IMAGE_CAPTURE" />~\n~    </intent>~\n~</queries>~\n~)~\n~
+Module1=AddedPlant
+Module10=dashboard
+Module11=DinoradoRice
+Module12=FlintCorn
+Module13=forgotpassword
+Module14=Globals
+Module15=glutinouscorn
+Module16=home
+Module17=IR64Rice
+Module18=JasmineRice
+Module19=|relative|..\login
+Module2=AddedPlant_Dashboard
+Module20=logs
+Module21=MalagkitRice
+Module22=MungBean
+Module23=Peanut
+Module24=PlantMonitoring
+Module25=Potato
+Module26=RedRice
+Module27=RiceGeneral
+Module28=SearchPlant
+Module29=signup
+Module3=AddPlant
+Module30=soilscan
+Module31=Soybean
+Module32=Starter
+Module33=StripedCorn
+Module34=sweetcorn
+Module35=SweetPotato
+Module36=TinawonRice
+Module37=Tomato
+Module38=ViewProfile
+Module39=Wheat
+Module4=B4XMainPage
+Module40=whitecorn
+Module41=yellowcorn
+Module42=YourLocation
+Module5=Banana
+Module6=BlackRice
+Module7=BlueCorn
+Module8=Cassava
+Module9=CheckPlant
+NumberOfFiles=98
+NumberOfLibraries=18
+NumberOfModules=42
+Version=13.4
+@EndOfDesignText@
+#Region  Project Attributes 
+	#ApplicationLabel: SoilMate
+	#VersionCode: 1000101
+	#VersionName: Evaluation Testing
+	'SupportedOrientations possible values: unspecified, landscape or portrait.
+	#SupportedOrientations: portrait
+	#CanInstallToExternalStorage: False
+	#BridgeLogger: True
+#End Region
+
+#Region  Activity Attributes 
+	#FullScreen: True
+	#IncludeTitle: False
+	#BridgeLogger: True
+#End Region
+
+'#BridgeLogger: True
+
+Sub Process_Globals
+	Public ActionBarHomeClicked As Boolean
+	Public CurrentUserID As Int
+	Public Location As YourLocation
+End Sub
+
+Sub Globals
+	Public serverIP As String
+	Private RTP As RuntimePermissions
+
+End Sub
+
+Sub Activity_Create(FirstTime As Boolean)
+	Dim pm As B4XPagesManager
+	pm.Initialize(Activity)
+	serverIP = "192.168.137.1"
+	
+	'---------------------------------------------
+	' No more MainWeatherPage registration here.
+	' Weather updates now handled directly in PLDASH.
+	'---------------------------------------------
+
+	'--- Initialize location manager ---
+	Location.Initialize
+	
+	
+	' --- Register pages safely here (only once) ---
+	Try
+		' PlantMonitoring page
+		If B4XPages.GetPage("PlantMonitoring") = Null Then
+			Dim pmModule As PlantMonitoring
+			pmModule.Initialize
+			B4XPages.AddPage("PlantMonitoring", pmModule)
+		End If
+
+		' Dashboard page
+		If B4XPages.GetPage("dashboard") = Null Then
+			Dim dash As dashboard
+			dash.Initialize
+			B4XPages.AddPage("dashboard", dash)
+		End If
+
+		' Home page (if you have a home page object)
+		If B4XPages.GetPage("home") = Null Then
+			Dim h As home
+			h.Initialize
+			B4XPages.AddPage("home", h)
+		End If
+	Catch
+		Log("Main: page registration warning: " & LastException)
+	End Try
+End Sub
+
+Sub StartCameraIntent (Intent1 As Intent)
+	StartActivity(Intent1)
+End Sub
+
+
+Sub RequestRTP
+	If Location.GPS.GPSEnabled = False Then
+		ToastMessageShow("Please enable GPS.", True)
+		StartActivity(Location.GPS.LocationSettingsIntent)
+	Else
+		RTP.CheckAndRequest(RTP.PERMISSION_ACCESS_FINE_LOCATION)
+	End If
+End Sub
+
+
+'Template version: B4A-1.01
+#Region Delegates
+
+Sub Activity_ActionBarHomeClick
+	ActionBarHomeClicked = True
+	B4XPages.Delegate.Activity_ActionBarHomeClick
+	ActionBarHomeClicked = False
+End Sub
+
+Sub Activity_KeyPress (KeyCode As Int) As Boolean
+	Return B4XPages.Delegate.Activity_KeyPress(KeyCode)
+End Sub
+
+Sub Activity_Resume
+	RequestRTP
+	B4XPages.Delegate.Activity_Resume
+End Sub
+
+Sub Activity_Pause (UserClosed As Boolean)
+	Location.GPS.Stop
+	B4XPages.Delegate.Activity_Pause
+End Sub
+
+'=========================================
+' ✅ Permission Result - Pass GPS to PLDASH
+'=========================================
+Sub Activity_PermissionResult (Permission As String, Result As Boolean)
+	B4XPages.Delegate.Activity_PermissionResult(Permission, Result)
+	If Result Then
+		Try
+			' Instead of MainWeatherPage, call PLDASH handler
+			Dim Dash As Object = B4XPages.GetPage("PlantMonitoring")
+			If Dash <> Null Then
+				CallSub(Dash, "OnLocationPermissionGranted")
+			End If
+		Catch
+			Log("No pldash handler found — safe to ignore.")
+		End Try
+
+		Location.StartGps
+	End If
+End Sub
+
+Sub Create_Menu (Menu As Object)
+	B4XPages.Delegate.Create_Menu(Menu)
+End Sub
+
+#if Java
+public boolean _onCreateOptionsMenu(android.view.Menu menu) {
+	 processBA.raiseEvent(null, "create_menu", menu);
+	 return true;
+	
+}
+#End If
+#End Region
+
+'Program code should go into B4XMainPage and other pages.
